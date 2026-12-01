@@ -72,6 +72,7 @@ Returns ENSv2 contracts for Ethereum Mainnet, or Sepolia when `isTestnet` is `tr
 `universalHelper` locates registries and owners in the ENSv2 hierarchy.
 `ensV1Resolver` is the `ENSV1Resolver` mirror used to resolve ENSv1 names through ENSv2.
 `publicResolverV2` is the shared public resolver that checks ENSv2 ownership and operator approvals.
+`userRegistryFactory` deploys `UserRegistry` proxies of `userRegistryImpl`; HCAs and PermissionedResolvers stay on `verifiableFactory`.
 Addresses follow the [official ENS deployment table](https://docs.ens.domains/learn/deployments/).
 
 ```typescript
