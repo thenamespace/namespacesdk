@@ -12,6 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
+## [1.3.1] - 2026-12-01
+
+Updated UserRegistryImpl address
+
 ## [1.3.0] - 2026-10-28
 
 ### Added
