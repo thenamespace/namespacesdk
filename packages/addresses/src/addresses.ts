@@ -45,6 +45,8 @@ export interface EnsV2Contracts {
     // Renews premigrated ENSv1 names still reserved on ENSv2
     ethRenewerV1: Address
     verifiableFactory: Address
+    // Deploys UserRegistry proxies; HCAs and PermissionedResolvers stay on verifiableFactory
+    userRegistryFactory: Address
     userRegistryImpl: Address
     permissionedResolverImpl: Address
     universalResolver: Address
@@ -145,7 +147,8 @@ const ensV2Contracts: Record<number, EnsV2Contracts> = {
         ethRegistrar: "0xD6D8369e55c94Ae8AFA714E6cF7AB5bE54D5CC81",
         ethRenewerV1: "0x56c447F308F463A01121C41E72b0E7e7557fCb68",
         verifiableFactory: "0x77510ba162dfeA3d8989E3f0928a691B345730D2",
-        userRegistryImpl: "0xFAA23592ACA10A6d8875b18eA86954e8EB6d8d72",
+        userRegistryFactory: "0x6B9BCAAd92b05ED24D3e01950048B73E8633053F",
+        userRegistryImpl: "0x3269b830b61b3186Dc6d2f57Cab118E2FBC3E2df",
         permissionedResolverImpl: "0x565b0F456a04Ac9b48758190e90030623Cff57C5",
         universalResolver: "0xeEeEEEeE14D718C2B47D9923Deab1335E144EeEe",
         universalHelper: "0x46AE127D14683Ac74eF151e46ae2117A1A25C676",
@@ -162,7 +165,8 @@ const ensV2Contracts: Record<number, EnsV2Contracts> = {
         ethRegistrar: "0xf633e7FC17e2bbE0D0965D18ec1821dcB754a3d3",
         ethRenewerV1: "0xf2ece44980778966b8a0FccB3A9E339440f6e045",
         verifiableFactory: "0xDa70306C98E97eCe36F997a21368e53298572991",
-        userRegistryImpl: "0x9BD8a88719068D09ecee662f36C0E3856708366a",
+        userRegistryFactory: "0xDa70306C98E97eCe36F997a21368e53298572991",
+        userRegistryImpl: "0x0822d199699f0a9D378617817a1439663234a126",
         permissionedResolverImpl: "0x115eb53F0c60696633855F90b138178Fb40b2b2C",
         universalResolver: "0xeEeEEEeE14D718C2B47D9923Deab1335E144EeEe",
         universalHelper: "0xd453e5Bdb62CC3beA84341B1e306319C8Ffd7DFe",
