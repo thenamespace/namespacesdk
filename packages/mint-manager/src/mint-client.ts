@@ -759,6 +759,10 @@ class MintClientImpl implements MintClient {
 /**
  * Create a new MintClient instance.
  *
+ * @deprecated Mint Manager is deprecated. It keeps working for onchain listings
+ * on ENSv1 names. Use `@thenamespace/offchain-manager` for new integrations.
+ * See https://docs.namespace.ninja/overview/ensv2
+ *
  * @example
  * ```typescript
  * import { createMintClient, MintManagerError } from '@thenamespace/mint-manager';
