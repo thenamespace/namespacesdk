@@ -13,7 +13,7 @@ Thanks for taking the time to contribute! This repository is a monorepo of TypeS
 | --- | --- |
 | [`@thenamespace/addresses`](./packages/addresses) | Namespace & ENS contract addresses |
 | [`@thenamespace/indexer`](./packages/indexer) | SDK for the Namespace Indexer API |
-| [`@thenamespace/mint-manager`](./packages/mint-manager) | Minting L2 subnames |
+| [`@thenamespace/mint-manager`](./packages/mint-manager) | Minting L2 subnames (deprecated) |
 | [`@thenamespace/offchain-manager`](./packages/offchain-manager) | Creating & managing off-chain ENS subnames |
 | [`@thenamespace/avatar`](./packages/avatar) | ENS avatar & header image uploads |
 

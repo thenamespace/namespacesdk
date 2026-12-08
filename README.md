@@ -16,7 +16,7 @@ images.
 | [`@thenamespace/addresses`](./packages/addresses) | Look up Namespace and ENS contract addresses by chain. |
 | [`@thenamespace/avatar`](./packages/avatar) | Upload and delete ENS avatar and header images using SIWE authentication. |
 | [`@thenamespace/indexer`](./packages/indexer) | Query L2 subnames, registries, and metadata through the Namespace Indexer API. |
-| [`@thenamespace/mint-manager`](./packages/mint-manager) | Check availability and mint ENS subnames on Mainnet and supported L2 networks. |
+| [`@thenamespace/mint-manager`](./packages/mint-manager) | **Deprecated.** Check availability and mint ENS subnames on Mainnet and supported L2 networks. Use `offchain-manager` for new integrations. |
 | [`@thenamespace/offchain-manager`](./packages/offchain-manager) | Create, update, query, and delete gasless offchain ENS subnames and records. |
 
 Each package is published independently on npm and has its own installation,
