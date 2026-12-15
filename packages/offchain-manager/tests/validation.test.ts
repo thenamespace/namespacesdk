@@ -1,5 +1,5 @@
 import { validateEnsName, validateSubname, validateAddress, validateApiKey } from '../src/offchain-client/validation';
-import { ChainName } from '../src/dto';
+import { ChainName, getCoinType } from '../src/dto';
 import { ValidationError } from '../src/offchain-client/errors';
 
 describe('Validation Functions', () => {
@@ -168,6 +168,8 @@ describe('Validation Functions', () => {
             expect(() => validateAddress(validEVMAddress, ChainName.WorldChain)).not.toThrow();
             expect(() => validateAddress(validEVMAddress, ChainName.Zora)).not.toThrow();
             expect(() => validateAddress(validEVMAddress, ChainName.Celo)).not.toThrow();
+            expect(() => validateAddress(validEVMAddress, ChainName.Robinhood)).not.toThrow();
+            expect(getCoinType(ChainName.Robinhood)).toBe(4663);
         });
 
     });

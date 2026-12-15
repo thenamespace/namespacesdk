@@ -68,6 +68,8 @@ export enum ChainName {
   Monad = "monad",
   /** Push Chain */
   Push = "push",
+  /** Robinhood Chain */
+  Robinhood = "robinhood",
   /** Polkadot */
   Polkadot = "dot",
   /** Vara Network */
@@ -216,6 +218,11 @@ export const chainMetadata: Record<ChainName, ChainMetadata> = {
   push: {
     label: "Push Chain",
     coin: 42101,
+    evm: true,
+  },
+  robinhood: {
+    label: "Robinhood Chain",
+    coin: 4663,
     evm: true,
   },
   dot: {

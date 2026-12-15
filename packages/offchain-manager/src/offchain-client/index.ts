@@ -208,7 +208,7 @@ export interface OffchainClient {
 
   /**
    * Set a default EVM address for all EVM-compatible chains to a subname.
-   * This sets the same address for Ethereum, Arbitrum, Optimism, Base, Polygon, BSC, Avalanche, Gnosis, zkSync, Linea, Scroll, Unichain, Berachain, WorldChain, Zora, Celo, and Monad.
+   * This sets the same address for Ethereum, Arbitrum, Optimism, Base, Polygon, BSC, Avalanche, Gnosis, zkSync, Linea, Scroll, Unichain, Berachain, WorldChain, Zora, Celo, Monad, Push, and Robinhood.
    * @param subname - Full subname (e.g., 'alice.example.eth')
    * @param value - EVM wallet address to set as default for all supported EVM chains
    * @throws {ValidationError} When address format is invalid
