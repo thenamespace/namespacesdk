@@ -64,7 +64,7 @@ import { ChainName } from "@thenamespace/offchain-manager";
 
 // Available chains: Ethereum, Solana, Arbitrum, Optimism, Base, Polygon,
 // BSC, Avalanche, Gnosis, zkSync, Cosmos, NEAR, Linea, Scroll, Bitcoin,
-// Starknet, Sui
+// Starknet, Sui, Robinhood
 ```
 
 ### Subname Management
@@ -164,7 +164,7 @@ await client.deleteAddressRecord("sub.example.eth", ChainName.Base);
 #### Set Default EVM Address
 
 ```typescript
-// Sets the same EVM address for all EVM-compatible chains (Ethereum, Arbitrum, Optimism, Base, Polygon, BSC, Avalanche, Gnosis, zkSync, Linea, Scroll, Unichain, Berachain, WorldChain, Zora, Celo, and Monad)
+// Sets the same EVM address for all EVM-compatible chains (Ethereum, Arbitrum, Optimism, Base, Polygon, BSC, Avalanche, Gnosis, zkSync, Linea, Scroll, Unichain, Berachain, WorldChain, Zora, Celo, Monad, Push, and Robinhood)
 await client.setDefaultEvmAddress("sub.example.eth", "0xYourEthereumAddress");
 ```
 

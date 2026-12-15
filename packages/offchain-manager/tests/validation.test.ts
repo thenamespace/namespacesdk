@@ -168,6 +168,7 @@ describe('Validation Functions', () => {
             expect(() => validateAddress(validEVMAddress, ChainName.WorldChain)).not.toThrow();
             expect(() => validateAddress(validEVMAddress, ChainName.Zora)).not.toThrow();
             expect(() => validateAddress(validEVMAddress, ChainName.Celo)).not.toThrow();
+            expect(() => validateAddress(validEVMAddress, ChainName.Robinhood)).not.toThrow();
         });
 
     });

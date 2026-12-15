@@ -196,6 +196,7 @@ export const validateAddress = (address: string, chain: ChainName): void => {
         case ChainName.Celo:
         case ChainName.Monad:
         case ChainName.Push:
+        case ChainName.Robinhood:
             // Ethereum-style addresses (EVM chains)
             if (!/^0x[a-fA-F0-9]{40}$/.test(address)) {
                 throw new ValidationError(`Invalid Ethereum-style address: ${address}`);
