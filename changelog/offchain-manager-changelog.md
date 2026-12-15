@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
+## [1.2.0] - 2026-12-15
+
+### Added
+- **Robinhood Chain**: Added support for Robinhood Chain (ChainName.Robinhood, chain ID 4663). setDefaultEvmAddress now sets it too.
+
 ## [1.1.3] - 2026-10-26
 
 Added new namespace onchain subnames deployment addresses
