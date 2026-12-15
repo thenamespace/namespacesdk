@@ -123,6 +123,7 @@ enum ChainName {
   Celo = "celo",
   Monad = "monad",
   Push = "push",
+  Robinhood = "robinhood",
 
   // Non-EVM chains
   Solana = "sol",

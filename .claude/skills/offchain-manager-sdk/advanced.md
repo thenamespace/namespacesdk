@@ -31,15 +31,15 @@ Resolution priority: domain-specific key → default key. Throws if neither is s
 
 ## Set Default EVM Address
 
-Set one address across all 19 EVM chains in a single call:
+Set one address across all 20 EVM chains in a single call:
 
 ```typescript
 await client.setDefaultEvmAddress('alice.example.eth', '0x...');
 ```
 
-Covers: Default, Ethereum, Arbitrum, Optimism, Base, Polygon, BSC, Avalanche, Gnosis, zkSync, Linea, Scroll, Unichain, Berachain, WorldChain, Zora, Celo, Monad, Push.
+Covers: Default, Ethereum, Arbitrum, Optimism, Base, Polygon, BSC, Avalanche, Gnosis, zkSync, Linea, Scroll, Unichain, Berachain, WorldChain, Zora, Celo, Monad, Push, Robinhood.
 
-Replaces 19 individual `addAddressRecord` calls.
+Replaces 20 individual `addAddressRecord` calls.
 
 ## Metadata for Filtering
 
