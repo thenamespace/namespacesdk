@@ -3,7 +3,10 @@
   <img alt="Namespace" src="https://raw.githubusercontent.com/thenamespace/namespacesdk/release/assets/namespace-logo-dark.png" width="320">
 </picture>
 
-# Namespace SDK - Mint Manager
+# Namespace SDK - Mint Manager (deprecated)
+
+> [!WARNING]
+> **Deprecated.** Mint Manager keeps working for onchain listings on ENSv1 names. For new integrations, use [offchain subnames](https://docs.namespace.ninja/developer-guide/guide/create-offchain-subnames) with [`@thenamespace/offchain-manager`](https://www.npmjs.com/package/@thenamespace/offchain-manager), or issue onchain subnames from the [Namespace App](https://app.namespace.ninja). See [ENSv2 and Namespace](https://docs.namespace.ninja/overview/ensv2).
 
 [![npm version](https://img.shields.io/npm/v/@thenamespace/mint-manager.svg)](https://www.npmjs.com/package/@thenamespace/mint-manager)
 

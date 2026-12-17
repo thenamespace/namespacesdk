@@ -1,7 +1,7 @@
 {
   "name": "@thenamespace/mint-manager",
   "version": "2.0.0",
-  "description": "Library for minting l2 subnames",
+  "description": "Deprecated. Library for minting l2 subnames. Use @thenamespace/offchain-manager for new integrations.",
   "license": "MIT",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
